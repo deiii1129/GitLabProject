@@ -1,1 +1,1 @@
-This lab demonstrates get and get up workflow using visual studio code
+This lab demonstrates Git and GitHub workflow using visual studio code
